@@ -1,0 +1,7 @@
+{
+  "name": "CineSnap - Movie & Scene Recognition",
+  "description": "Identifica film e scene specifiche tramite immagini o descrizioni testuali.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
